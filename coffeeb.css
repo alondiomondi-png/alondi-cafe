@@ -1,0 +1,81 @@
+header{
+    background-color: #856553;
+    padding: 10px 15px;
+    border:none;
+    border-radius: 10px;
+    position:relative;
+
+}
+nav{
+    justify-content: center;
+    gap: 30px;
+    display: flex;
+}
+a{
+    text-decoration: none;
+    color:#3B2418;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+h1{
+    color: #3B2418;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(coffee2.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    backface-visibility:visible;
+}
+p{
+    color:rgb(12, 7, 1);
+    font-weight: bold;
+    font-display: block;
+    text-shadow:beige;
+}
+#Coffee{
+    text-align: center;
+     background-color: rgb(244,235,221,0.90);
+    padding:20px;
+    margin:20px auto;
+    border-radius: 12px;
+    max-width:700px;
+}
+#Cold{
+    text-align: center;
+    background-color: rgb(244,235,221,0.90);
+    padding:20px;
+    margin:20px auto;
+    border-radius: 12px;
+    max-width:700px;
+}
+#Bakery{
+    text-align: center;
+      background-color: rgb(244,235,221,0.90);
+    padding:20px;
+    margin:20px auto;
+    border-radius: 12px;
+    max-width:700px;
+}
+#Light{
+    text-align: center;
+        background-color: rgb(244,235,221,0.90);
+    padding:20px;
+    margin:20px auto;
+    border-radius: 12px;
+    max-width:700px;
+}
+button{
+    background-color: #C49A6C;
+    padding: 5px 20px;
+    border: 3px solid #3B2418;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #72503d;
+    transform:scale(1.055 , 1.055);
+}
